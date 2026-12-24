@@ -26,4 +26,4 @@ async def main(host: str, appkey: str):
 
 
 if __name__ == "__main__":
-    asyncio.run(main(host="hostname", appkey="12345"))
+    asyncio.run(main(host="10.0.0.2", appkey="12345"))
